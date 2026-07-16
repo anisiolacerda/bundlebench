@@ -1,0 +1,219 @@
+{
+  "description": "AB2 retrieve-then-rerank component ablation, MealRec+H/+L, 5 seeds, hit@1 median",
+  "reference_cooc": {
+    "mealrec_h": 0.1323,
+    "mealrec_l": 0.149
+  },
+  "arms": {
+    "cf64": {
+      "label": "rerank, CF d=64 (published)",
+      "mealrec_h": {
+        "rr_hit@1": 0.1642,
+        "p": 0.03125,
+        "fusion_w": [
+          0.73,
+          1.221,
+          0.038
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.1643,
+        "p": 0.03125,
+        "fusion_w": [
+          0.83,
+          1.139,
+          0.063
+        ]
+      }
+    },
+    "content": {
+      "label": "rerank, content emb",
+      "mealrec_h": {
+        "rr_hit@1": 0.1323,
+        "p": 0.4375,
+        "fusion_w": [
+          0.957,
+          1.18,
+          0.969
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.1541,
+        "p": 0.0625,
+        "fusion_w": [
+          1.361,
+          1.171,
+          0.868
+        ]
+      }
+    },
+    "random": {
+      "label": "rerank, random emb (control)",
+      "mealrec_h": {
+        "rr_hit@1": 0.1676,
+        "p": 0.03125,
+        "fusion_w": [
+          1.005,
+          0.847,
+          1.08
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.1719,
+        "p": 0.03125,
+        "fusion_w": [
+          1.386,
+          1.091,
+          0.88
+        ]
+      }
+    },
+    "cf32": {
+      "label": "rerank, CF d=32",
+      "mealrec_h": {
+        "rr_hit@1": 0.146,
+        "p": 0.03125,
+        "fusion_w": [
+          0.798,
+          1.195,
+          0.11
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.1575,
+        "p": 0.03125,
+        "fusion_w": [
+          0.952,
+          1.148,
+          0.095
+        ]
+      }
+    },
+    "cf128": {
+      "label": "rerank, CF d=128",
+      "mealrec_h": {
+        "rr_hit@1": 0.1837,
+        "p": 0.03125,
+        "fusion_w": [
+          0.701,
+          1.242,
+          0.047
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.188,
+        "p": 0.03125,
+        "fusion_w": [
+          0.747,
+          1.127,
+          0.053
+        ]
+      }
+    },
+    "cf256": {
+      "label": "rerank, CF d=256",
+      "mealrec_h": {
+        "rr_hit@1": 0.1903,
+        "p": 0.03125,
+        "fusion_w": [
+          0.698,
+          1.242,
+          0.073
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.2015,
+        "p": 0.03125,
+        "fusion_w": [
+          0.743,
+          1.17,
+          0.094
+        ]
+      }
+    },
+    "cf64_topm20": {
+      "label": "top-M=20",
+      "mealrec_h": {
+        "rr_hit@1": 0.1631,
+        "p": 0.03125,
+        "fusion_w": [
+          0.73,
+          1.221,
+          0.038
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.1643,
+        "p": 0.03125,
+        "fusion_w": [
+          0.83,
+          1.139,
+          0.063
+        ]
+      }
+    },
+    "cf64_topm100": {
+      "label": "top-M=100",
+      "mealrec_h": {
+        "rr_hit@1": 0.1642,
+        "p": 0.03125,
+        "fusion_w": [
+          0.73,
+          1.221,
+          0.038
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.1643,
+        "p": 0.03125,
+        "fusion_w": [
+          0.83,
+          1.139,
+          0.063
+        ]
+      }
+    },
+    "cf64_topm200": {
+      "label": "top-M=200",
+      "mealrec_h": {
+        "rr_hit@1": 0.1642,
+        "p": 0.03125,
+        "fusion_w": [
+          0.73,
+          1.221,
+          0.038
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.1643,
+        "p": 0.03125,
+        "fusion_w": [
+          0.83,
+          1.139,
+          0.063
+        ]
+      }
+    },
+    "cf64_retrpop": {
+      "label": "retrieval=popularity",
+      "mealrec_h": {
+        "rr_hit@1": 0.1601,
+        "p": 0.03125,
+        "fusion_w": [
+          0.73,
+          1.221,
+          0.038
+        ]
+      },
+      "mealrec_l": {
+        "rr_hit@1": 0.1363,
+        "p": 1.0,
+        "fusion_w": [
+          0.83,
+          1.139,
+          0.063
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "dataset": "spotify90",
+  "n_items": 254155,
+  "n_test": 969,
+  "gt_len": 45,
+  "rho": 100,
+  "epochs": 30,
+  "means": {
+    "popularity": {
+      "f1": 0.017750257997936017,
+      "jaccard": 0.009255638902130738,
+      "oas": 0.4127221072575133,
+      "precision": 0.017750257997936017,
+      "recall_set": 0.017750257997936017,
+      "hit@1": 0.030959752321981424,
+      "mrr": 0.07139357483751027,
+      "recall@1": 0.0006879944960440317,
+      "recall@10": 0.004861827772044491,
+      "recall@45": 0.016718266253869973,
+      "recall@50": 0.01871345029239766,
+      "recall@100": 0.030868019722508883,
+      "recall@500": 0.10556128884302259
+    },
+    "cooccurrence": {
+      "f1": 0.06843251920651301,
+      "jaccard": 0.03678558962853057,
+      "oas": 0.6248023722809043,
+      "precision": 0.06843251920651301,
+      "recall_set": 0.06843251920651301,
+      "hit@1": 0.13725490196078433,
+      "mrr": 0.24655262968667646,
+      "recall@1": 0.0030501089324618735,
+      "recall@10": 0.01965370943699117,
+      "recall@45": 0.06217176929251232,
+      "recall@50": 0.06714826281389749,
+      "recall@100": 0.11205137025570461,
+      "recall@500": 0.2916179337231969
+    },
+    "setcompleter": {
+      "f1": 0.03761036578374039,
+      "jaccard": 0.019725114911884518,
+      "oas": 0.5674581682718944,
+      "precision": 0.03761036578374039,
+      "recall_set": 0.03761036578374039,
+      "hit@1": 0.05159958720330237,
+      "mrr": 0.13180418921087259,
+      "recall@1": 0.0011466574934067195,
+      "recall@10": 0.010021786492374729,
+      "recall@45": 0.03761036578374039,
+      "recall@50": 0.04111913771356496,
+      "recall@100": 0.07499140006879944,
+      "recall@500": 0.22997362687765163
+    }
+  },
+  "setcompleter_rho100_control_f1": 0.3665405343423919,
+  "significance": {
+    "f1": {
+      "cooc_gt_setcompleter": {
+        "statistic": 229899.0,
+        "p_value": 5.789477923495603e-65,
+        "median_diff": 0.022222222222222223,
+        "n": 730
+      },
+      "setcompleter_gt_pop": {
+        "statistic": 140231.0,
+        "p_value": 8.065554154250021e-41,
+        "median_diff": 0.0,
+        "n": 586
+      }
+    },
+    "jaccard": {
+      "cooc_gt_setcompleter": {
+        "statistic": 228707.0,
+        "p_value": 3.478173490180221e-63,
+        "median_diff": 0.011235955056179775,
+        "n": 730
+      },
+      "setcompleter_gt_pop": {
+        "statistic": 137730.5,
+        "p_value": 4.975398444217743e-37,
+        "median_diff": 0.0,
+        "n": 586
+      }
+    },
+    "oas": {
+      "cooc_gt_setcompleter": {
+        "statistic": 363119.0,
+        "p_value": 3.0285012424872646e-49,
+        "median_diff": 0.03094482421875,
+        "n": 969
+      },
+      "setcompleter_gt_pop": {
+        "statistic": 462069.0,
+        "p_value": 5.297793096226618e-150,
+        "median_diff": 0.13140711188316345,
+        "n": 969
+      }
+    },
+    "hit@1": {
+      "cooc_gt_setcompleter": {
+        "statistic": 8700.0,
+        "p_value": 5.244593197683531e-12,
+        "median_diff": 0.0,
+        "n": 149
+      },
+      "setcompleter_gt_pop": {
+        "statistic": 1679.0,
+        "p_value": 0.009211062727049501,
+        "median_diff": 0.0,
+        "n": 72
+      }
+    },
+    "recall@50": {
+      "cooc_gt_setcompleter": {
+        "statistic": 220961.0,
+        "p_value": 1.092035671734379e-50,
+        "median_diff": 0.022222222222222223,
+        "n": 735
+      },
+      "setcompleter_gt_pop": {
+        "statistic": 146359.5,
+        "p_value": 8.263145712357911e-46,
+        "median_diff": 0.0,
+        "n": 592
+      }
+    },
+    "recall@100": {
+      "cooc_gt_setcompleter": {
+        "statistic": 265050.0,
+        "p_value": 3.3256931413592306e-62,
+        "median_diff": 0.022222222222222227,
+        "n": 794
+      },
+      "setcompleter_gt_pop": {
+        "statistic": 214002.5,
+        "p_value": 6.211926458845944e-73,
+        "median_diff": 0.022222222222222223,
+        "n": 691
+      }
+    },
+    "mrr": {
+      "cooc_gt_setcompleter": {
+        "statistic": 316250.5,
+        "p_value": 7.833468965985369e-35,
+        "median_diff": 0.0275836111409829,
+        "n": 929
+      },
+      "setcompleter_gt_pop": {
+        "statistic": 336856.0,
+        "p_value": 1.248188059782364e-36,
+        "median_diff": 0.011411121825779491,
+        "n": 957
+      }
+    }
+  }
+}

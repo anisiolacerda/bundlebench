@@ -1,0 +1,39 @@
+{
+  "dataset": "steam",
+  "n_items": 2787,
+  "n_test": 60,
+  "min_size": 2,
+  "seed": 0,
+  "sasrec_oneshot": {
+    "f1": 0.0,
+    "jaccard": 0.0,
+    "hit@1": 0.0,
+    "mrr": 0.004007126445159113
+  },
+  "sasrec_sequential": {
+    "f1": 0.0,
+    "jaccard": 0.0
+  },
+  "cooccurrence": {
+    "f1": 0.10736215538847119,
+    "jaccard": 0.08984848484848484
+  },
+  "seq_vs_oneshot_f1": {
+    "statistic": 0.0,
+    "p_value": 1.0,
+    "median_diff": 0.0,
+    "n": 0
+  },
+  "cooc_gt_sasrec_oneshot_f1": {
+    "statistic": 55.0,
+    "p_value": 0.0009765625,
+    "median_diff": 0.0,
+    "n": 10
+  },
+  "cooc_gt_sasrec_sequential_f1": {
+    "statistic": 55.0,
+    "p_value": 0.0009765625,
+    "median_diff": 0.0,
+    "n": 10
+  }
+}

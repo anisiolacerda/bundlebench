@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use BundleBench, please cite the paper below."
+title: "BundleBench: A Full-Catalog Benchmark and Evaluation Suite for Bundle Completion"
+authors:
+  - name: "The BundleBench Authors"
+repository-code: "https://github.com/anisiolacerda/bundlebench"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "BundleBench: A Full-Catalog Benchmark and Evaluation Suite for Bundle Completion"
+  authors:
+    - name: "The BundleBench Authors"
+  collection-title: "Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (Datasets and Benchmarks Track)"
+  year: 2027

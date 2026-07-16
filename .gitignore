@@ -1,0 +1,18 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# datasets and model artifacts (never committed; see DATASHEET.md for access links)
+data/
+*.pt
+*.ckpt
+*.npz
+
+# local working outputs (curated per-seed evidence lives in results/, which IS committed)
+results/_working/

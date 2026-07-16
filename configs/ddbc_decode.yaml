@@ -1,0 +1,19 @@
+# Exact decode configuration behind the paper's DDBC rows (Table "Full-catalog leaderboard",
+# decode-budget sweep appendix). Consumed together with the trained checkpoints and RVQ token
+# caches archived in the paper's DOI record; see scripts/eval_ddbc_fullcatalog.py.
+decode:
+  n_denoising_steps: 25        # paper default; the appendix sweeps {5, 10, 25, 50, 100}
+  weights: ema                 # exponential-moving-average weights (raw also reported)
+  seed: 0                      # headline decode seed; robustness reported over seeds 0-3
+  temperature: 1.0
+rvq:
+  n_semantic_levels: 3         # levels trained on the CLHE features
+  n_total_digits: 4            # semantic levels + 1 dedup digit; the decode consumes all 4.
+                               # Passing 3 here silently drops the dedup digit -- do not.
+retrieval:
+  space: clhe                  # cosine in the CLHE item-feature space (DDBC's own evaluator)
+  set_decode: greedy_without_replacement   # per-slot nearest candidate, without replacement
+  candidate_pool: full_catalog # the only change from DDBC's shipped rho=100 shortlist
+metrics:
+  set: [f1, jaccard, oas]      # DDBC's own set-level metrics (oracle target size |G|)
+  ranking: [hit@1, mrr, recall@100]

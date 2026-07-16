@@ -1,0 +1,179 @@
+{
+  "dataset": "ifashion",
+  "n_items": 42563,
+  "n_test": 1741,
+  "min_size": 4,
+  "seed": 0,
+  "svd_dim": 64,
+  "rhos": [
+    5,
+    10,
+    20,
+    50,
+    100,
+    500,
+    "full"
+  ],
+  "methods": {
+    "popularity": {
+      "full_catalog_hit@1": 0.00402067777139575,
+      "by_rho": {
+        "5": {
+          "shortlist_hit@1": 0.2588918461166223,
+          "inflation": 64.39010058414848,
+          "inflation_per_item": Infinity
+        },
+        "10": {
+          "shortlist_hit@1": 0.19864505202032423,
+          "inflation": 49.40586222391207,
+          "inflation_per_item": Infinity
+        },
+        "20": {
+          "shortlist_hit@1": 0.15170578272441326,
+          "inflation": 37.73139538902907,
+          "inflation_per_item": Infinity
+        },
+        "50": {
+          "shortlist_hit@1": 0.09581417856278732,
+          "inflation": 23.830354982544673,
+          "inflation_per_item": Infinity
+        },
+        "100": {
+          "shortlist_hit@1": 0.06677957899830632,
+          "inflation": 16.609035290864473,
+          "inflation_per_item": Infinity
+        },
+        "500": {
+          "shortlist_hit@1": 0.02492136462617953,
+          "inflation": 6.198299402025508,
+          "inflation_per_item": Infinity
+        },
+        "full": {
+          "shortlist_hit@1": 0.0,
+          "inflation": 0.0,
+          "inflation_per_item": Infinity
+        }
+      }
+    },
+    "cooccurrence": {
+      "full_catalog_hit@1": 0.026421596783457783,
+      "by_rho": {
+        "5": {
+          "shortlist_hit@1": 0.0757319138640213,
+          "inflation": 2.8662883051578496,
+          "inflation_per_item": 8.025641025641027
+        },
+        "10": {
+          "shortlist_hit@1": 0.07476409387853859,
+          "inflation": 2.8296584226638193,
+          "inflation_per_item": 7.923076923076923
+        },
+        "20": {
+          "shortlist_hit@1": 0.07234454391483185,
+          "inflation": 2.7380837164287444,
+          "inflation_per_item": 7.666666666666668
+        },
+        "50": {
+          "shortlist_hit@1": 0.06871521896927171,
+          "inflation": 2.6007216570761313,
+          "inflation_per_item": 7.282051282051282
+        },
+        "100": {
+          "shortlist_hit@1": 0.06436002903459956,
+          "inflation": 2.4358871858529962,
+          "inflation_per_item": 6.82051282051282
+        },
+        "500": {
+          "shortlist_hit@1": 0.04742317928865231,
+          "inflation": 1.7948642422074712,
+          "inflation_per_item": 5.025641025641026
+        },
+        "full": {
+          "shortlist_hit@1": 0.009436244858456327,
+          "inflation": 0.3571413543167927,
+          "inflation_per_item": 1.0
+        }
+      }
+    },
+    "ppmi_svd_cf": {
+      "full_catalog_hit@1": 0.004595060310166571,
+      "by_rho": {
+        "5": {
+          "shortlist_hit@1": 0.30704089039438665,
+          "inflation": 66.81977377207839,
+          "inflation_per_item": 181.28571428571428
+        },
+        "10": {
+          "shortlist_hit@1": 0.2141301717880474,
+          "inflation": 46.60007863537382,
+          "inflation_per_item": 126.42857142857142
+        },
+        "20": {
+          "shortlist_hit@1": 0.14105976288410355,
+          "inflation": 30.698130897653034,
+          "inflation_per_item": 83.28571428571428
+        },
+        "50": {
+          "shortlist_hit@1": 0.08371642874425357,
+          "inflation": 18.21878780546818,
+          "inflation_per_item": 49.42857142857143
+        },
+        "100": {
+          "shortlist_hit@1": 0.058311154125332686,
+          "inflation": 12.689964916525525,
+          "inflation_per_item": 34.42857142857142
+        },
+        "500": {
+          "shortlist_hit@1": 0.02685700459714493,
+          "inflation": 5.844755625453666,
+          "inflation_per_item": 15.857142857142856
+        },
+        "full": {
+          "shortlist_hit@1": 0.0016936849745947254,
+          "inflation": 0.36858819259617714,
+          "inflation_per_item": 1.0
+        }
+      }
+    },
+    "item_knn": {
+      "full_catalog_hit@1": 0.00402067777139575,
+      "by_rho": {
+        "5": {
+          "shortlist_hit@1": 0.20856520687152189,
+          "inflation": 51.8731464519028,
+          "inflation_per_item": 143.66666666666666
+        },
+        "10": {
+          "shortlist_hit@1": 0.17904669731429954,
+          "inflation": 44.53147143202793,
+          "inflation_per_item": 123.33333333333333
+        },
+        "20": {
+          "shortlist_hit@1": 0.14856036777159448,
+          "inflation": 36.94908575576371,
+          "inflation_per_item": 102.33333333333333
+        },
+        "50": {
+          "shortlist_hit@1": 0.09968545850471812,
+          "inflation": 24.793197608102034,
+          "inflation_per_item": 68.66666666666667
+        },
+        "100": {
+          "shortlist_hit@1": 0.06411807403822889,
+          "inflation": 15.947080985793784,
+          "inflation_per_item": 44.16666666666667
+        },
+        "500": {
+          "shortlist_hit@1": 0.02492136462617953,
+          "inflation": 6.198299402025508,
+          "inflation_per_item": 17.166666666666668
+        },
+        "full": {
+          "shortlist_hit@1": 0.0014517299782240503,
+          "inflation": 0.36106598458401024,
+          "inflation_per_item": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "dataset": "netease",
+  "n_items": 123628,
+  "n_test": 2000,
+  "min_size": 2,
+  "seed": 0,
+  "sasrec_oneshot": {
+    "f1": 0.007549092463796212,
+    "jaccard": 0.003924093453584807,
+    "hit@1": 0.019,
+    "mrr": 0.039391651696258495
+  },
+  "sasrec_sequential": {
+    "f1": 0.007526166810227296,
+    "jaccard": 0.003921333163570531
+  },
+  "cooccurrence": {
+    "f1": 0.14917675403072866,
+    "jaccard": 0.09632437142839383
+  },
+  "seq_vs_oneshot_f1": {
+    "statistic": 5353.5,
+    "p_value": 0.5656612899267315,
+    "median_diff": 0.0,
+    "n": 147
+  },
+  "cooc_gt_sasrec_oneshot_f1": {
+    "statistic": 891558.5,
+    "p_value": 8.87418079419235e-219,
+    "median_diff": 0.07692307692307693,
+    "n": 1336
+  },
+  "cooc_gt_sasrec_sequential_f1": {
+    "statistic": 897339.5,
+    "p_value": 1.0276875244863615e-218,
+    "median_diff": 0.07692307692307693,
+    "n": 1341
+  }
+}

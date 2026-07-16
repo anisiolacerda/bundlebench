@@ -1,0 +1,39 @@
+{
+  "dataset": "youshu",
+  "n_items": 28074,
+  "n_test": 477,
+  "min_size": 2,
+  "seed": 0,
+  "sasrec_oneshot": {
+    "f1": 0.003941167621473256,
+    "jaccard": 0.002037098828463332,
+    "hit@1": 0.0041928721174004195,
+    "mrr": 0.027389489261232882
+  },
+  "sasrec_sequential": {
+    "f1": 0.004066670704320114,
+    "jaccard": 0.002098143962514127
+  },
+  "cooccurrence": {
+    "f1": 0.09237905600003846,
+    "jaccard": 0.05178770827056828
+  },
+  "seq_vs_oneshot_f1": {
+    "statistic": 185.5,
+    "p_value": 0.2679308035492546,
+    "median_diff": 0.0,
+    "n": 25
+  },
+  "cooc_gt_sasrec_oneshot_f1": {
+    "statistic": 40573.5,
+    "p_value": 5.720218552597362e-48,
+    "median_diff": 0.06666666666666667,
+    "n": 285
+  },
+  "cooc_gt_sasrec_sequential_f1": {
+    "statistic": 40312.5,
+    "p_value": 6.529691865904006e-48,
+    "median_diff": 0.06666666666666667,
+    "n": 284
+  }
+}

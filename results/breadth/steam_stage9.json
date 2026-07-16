@@ -1,0 +1,142 @@
+{
+  "dataset": "steam",
+  "n_items": 2787,
+  "n_test": 28,
+  "means": {
+    "popularity": {
+      "f1": 0.0,
+      "jaccard": 0.0,
+      "hit@1": 0.0,
+      "mrr": 0.0007397837881955545,
+      "recall@1": 0.0,
+      "recall@10": 0.0,
+      "recall@20": 0.0,
+      "recall@50": 0.0,
+      "recall@100": 0.0
+    },
+    "cooccurrence": {
+      "f1": 0.04285714285714286,
+      "jaccard": 0.03968253968253969,
+      "hit@1": 0.07142857142857142,
+      "mrr": 0.08876081090682718,
+      "recall@1": 0.013095238095238096,
+      "recall@10": 0.08214285714285714,
+      "recall@20": 0.1761904761904762,
+      "recall@50": 0.2648809523809524,
+      "recall@100": 0.2738095238095238
+    },
+    "ppmi_svd_cf": {
+      "f1": 0.039880952380952385,
+      "jaccard": 0.026927437641723357,
+      "hit@1": 0.03571428571428571,
+      "mrr": 0.08949243937944842,
+      "recall@1": 0.0071428571428571435,
+      "recall@10": 0.1476190476190476,
+      "recall@20": 0.20833333333333334,
+      "recall@50": 0.2738095238095238,
+      "recall@100": 0.2738095238095238
+    },
+    "item_knn": {
+      "f1": 0.12083333333333333,
+      "jaccard": 0.09546485260770975,
+      "hit@1": 0.07142857142857142,
+      "mrr": 0.13930547321619532,
+      "recall@1": 0.013095238095238096,
+      "recall@10": 0.20416666666666666,
+      "recall@20": 0.23809523809523808,
+      "recall@50": 0.2738095238095238,
+      "recall@100": 0.2738095238095238
+    },
+    "sasrec": {
+      "f1": 0.0,
+      "jaccard": 0.0,
+      "hit@1": 0.0,
+      "mrr": 0.006936638460092655,
+      "recall@1": 0.0,
+      "recall@10": 0.0,
+      "recall@20": 0.0,
+      "recall@50": 0.016165413533834588,
+      "recall@100": 0.040470969089390144
+    }
+  },
+  "vs_cooc": {
+    "ppmi_svd_cf_gt_cooc": {
+      "f1": {
+        "statistic": 1.0,
+        "p_value": 0.75,
+        "median_diff": 0.0,
+        "n": 2
+      },
+      "jaccard": {
+        "statistic": 1.0,
+        "p_value": 0.75,
+        "median_diff": 0.0,
+        "n": 2
+      },
+      "hit@1": {
+        "statistic": 0.0,
+        "p_value": 1.0,
+        "median_diff": 0.0,
+        "n": 1
+      },
+      "recall@20": {
+        "statistic": 3.0,
+        "p_value": 0.25,
+        "median_diff": 0.0,
+        "n": 2
+      }
+    },
+    "item_knn_gt_cooc": {
+      "f1": {
+        "statistic": 10.0,
+        "p_value": 0.0625,
+        "median_diff": 0.0,
+        "n": 4
+      },
+      "jaccard": {
+        "statistic": 10.0,
+        "p_value": 0.0625,
+        "median_diff": 0.0,
+        "n": 4
+      },
+      "hit@1": {
+        "statistic": 0.0,
+        "p_value": 1.0,
+        "median_diff": 0.0,
+        "n": 0
+      },
+      "recall@20": {
+        "statistic": 6.0,
+        "p_value": 0.125,
+        "median_diff": 0.0,
+        "n": 3
+      }
+    },
+    "cooc_gt_sasrec": {
+      "f1": {
+        "statistic": 3.0,
+        "p_value": 0.25,
+        "median_diff": 0.0,
+        "n": 2
+      },
+      "jaccard": {
+        "statistic": 3.0,
+        "p_value": 0.25,
+        "median_diff": 0.0,
+        "n": 2
+      },
+      "hit@1": {
+        "statistic": 3.0,
+        "p_value": 0.25,
+        "median_diff": 0.0,
+        "n": 2
+      },
+      "recall@20": {
+        "statistic": 21.0,
+        "p_value": 0.015625,
+        "median_diff": 0.0,
+        "n": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "dataset": "ifashion",
+  "n_items": 42563,
+  "n_test": 1741,
+  "min_size": 4,
+  "seed": 0,
+  "sasrec_oneshot": {
+    "f1": 0.006126747080222094,
+    "jaccard": 0.003905801263641585,
+    "hit@1": 0.010913268236645606,
+    "mrr": 0.01857567699736307
+  },
+  "sasrec_sequential": {
+    "f1": 0.006126747080222094,
+    "jaccard": 0.0038675090943901974
+  },
+  "cooccurrence": {
+    "f1": 0.01675282404748229,
+    "jaccard": 0.012042887229561554
+  },
+  "seq_vs_oneshot_f1": {
+    "statistic": 41.5,
+    "p_value": 0.6510009765625,
+    "median_diff": 0.0,
+    "n": 13
+  },
+  "cooc_gt_sasrec_oneshot_f1": {
+    "statistic": 2146.5,
+    "p_value": 3.8090273266335117e-06,
+    "median_diff": 0.0,
+    "n": 73
+  },
+  "cooc_gt_sasrec_sequential_f1": {
+    "statistic": 2189.0,
+    "p_value": 1.249087699968136e-06,
+    "median_diff": 0.0,
+    "n": 73
+  }
+}

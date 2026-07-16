@@ -189,7 +189,7 @@ non-commercial research consistent with those licenses.
 ```bibtex
 @inproceedings{bundlebench,
   title     = {BundleBench: A Full-Catalog Benchmark and Evaluation Suite for Bundle Completion},
-  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data
+  booktitle = {Submitted to the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data
                Mining (Datasets and Benchmarks Track)},
   year      = {2027}
 }
